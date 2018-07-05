@@ -17,6 +17,14 @@ You will be working with three public datasets:
 * [A list of first names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/first-names.txt) (TXT)
 * [A list of last names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/last-names.txt) (TXT)
 
+If you're having trouble downloading these files, they are all available in this Git repository and at their sources:
+
+UNESCO World Heritage sites
+http://whc.unesco.org/en/list/xml/
+
+First and last names
+https://github.com/smashew/NameDatabases
+
 ### Database
 
 1. Import the list of UNESCO sites (at minimum site name ("site"), latitude and longitude).

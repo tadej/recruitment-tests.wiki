@@ -20,19 +20,23 @@ You will be working with three public datasets:
 ## Database
 
 1. Import the list of UNESCO sites (at minimum site name ("site"), latitude and longitude).
-2. Create a list of randomly generated personal names ("Name Surname" pairs). They should be as diverse as possible (e.g. don't let all names start with "A") and the names should not repeat. These will be our tourist agents.
-3. Assign each of the UNESCO sites a unique tourist agent.
+2. Create a list of randomly generated personal names ("Name Surname" pairs). They should be as diverse as possible (e.g. don't let all names start with "A") and the names should not repeat. These will be our travel agents.
+3. Assign each of the UNESCO sites a unique travel agent.
 
 ## Website
 
-Create a website where the user can type in a location (e.g. _Betnavska cesta 120, Maribor, Slovenia_) and get a list of 5 closest UNESCO sites with their corresponding tourist agent.
+Create a website where the user can type in a location (e.g. _Betnavska cesta 120, Maribor, Slovenia_).
 
-_Hint 1: you can use the Google Maps API to get the coordinates or the typed in location_
+The website should then display a list of the 5 closest (by air) UNESCO sites with their corresponding tourist agent.
+
+_Hint 1: you can use the Google Maps API to get the coordinates or the typed-in location, but not to query distances_
 
 _Hint 2: typing in just the coordinates (not the location) is also acceptable (but not preferred)_
 
 ## Technology
 
-You can use whatever web technologies and databases you feel comfortable with. But please keep in mind that we cannot spend much time setting up environments, so if your code is something other than Node.js or PHP and the database MySQL or PostgreSQL, please provide a link where we can test your solution.
+Feel free to use whatever web technologies and databases you feel comfortable with. 
+But please keep in mind that we are testing multiple candidates and cannot spend much time setting up environments. 
+If your code is something other than Node.js or PHP and MySQL or PostgreSQL, please provide a link where we can test your solution.
 
 _This page was inspired by https://github.com/justeat/JustEat.RecruitmentTest._

@@ -1,14 +1,14 @@
 Thank you for taking the time to work this test. While completing this test does not guarantee that we will hire you, it will move us closer to understanding whether we are a good match.
 
 The test consists of two parts:
-* A coding test
-* A few technical questions
+1. The assignment (coding test)
+2. A few technical questions
 
 Deliverables:
 * CT-Assets-Backend-{name surname}.ZIP (code and database export)
 * CT-Answers.txt (you can use markdown)
 
-## The Assignment (Coding Test)
+## 1. The Assignment (Coding Test)
 
 ### Test Datasets
 
@@ -48,15 +48,16 @@ _Hint 2: typing in just the coordinates (not the location) is also acceptable (b
 Feel free to use whatever languages, web technologies and databases you feel comfortable with. 
 But please keep in mind that we are testing multiple candidates and cannot spend much time setting up environments. 
 If your code is something other than Node.js or PHP and MySQL or PostgreSQL, please provide a link where we can test your solution.
-***
-## A Few Technical Questions
+
+
+## 2. Technical Questions
 
 1. How much time did you spend working on your solution? 
 2. What could you do to improve it if you had more time?
 3. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
 4. Please describe yourself using JSON.
 
-**Please send your deliverables to the person you were in touch with (recruiter, engineer, CTO).**
+**Please send your deliverables to the person you were in touch with (recruiter, project manager, engineer, CTO).**
 
 We'll get back to you as soon as possible!
 

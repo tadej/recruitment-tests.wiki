@@ -1,5 +1,4 @@
 # Backend Engineer Test
-***
 
 Thank you for taking the time to complete on this test.
 
@@ -12,7 +11,7 @@ Deliverables:
 * CT-Answers.txt
 
 # Coding Test
-***
+
 
 
 _This page was inspired by https://github.com/justeat/JustEat.RecruitmentTest._

@@ -28,6 +28,7 @@ You will be working with three public datasets:
 Create a website where the user can type in a location (e.g. _Betnavska cesta 120, Maribor, Slovenia_) and get a list of 5 closest UNESCO sites with their corresponding tourist agent.
 
 _Hint 1: you can use the Google Maps API to get the coordinates or the typed in location_
+
 _Hint 2: typing in just the coordinates (not the location) is also acceptable (but not preferred)_
 
 

@@ -1,6 +1,6 @@
 # Backend Engineer Test
 
-Thank you for taking the time to complete on this test.
+Thank you for taking the time to work this test.
 
 The test consists of two parts:
 * A coding test

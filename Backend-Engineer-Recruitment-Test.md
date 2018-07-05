@@ -1,4 +1,4 @@
-Thank you for taking the time to work this test.
+Thank you for taking the time to work this test. 
 
 The test consists of two parts:
 * A coding test
@@ -56,6 +56,9 @@ If your code is something other than Node.js or PHP and MySQL or PostgreSQL, ple
 3. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
 4. Please describe yourself using JSON.
 
+**Please send your deliverables to the person you were in touch with (recruiter, engineer, CTO).**
+
+We'll get back to you as soon as possible!
 
 ***
 

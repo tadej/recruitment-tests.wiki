@@ -19,7 +19,9 @@ You will be working with three public datasets:
 
 ## Database
 
-1. Import the list of UNESCO sites (<site/>, <latitude/> and <longitude/>)
+1. Import the list of UNESCO sites (at minimum site name ("site"), latitude and longitude)
+2. Create a list of randomly generated personal names ("Name Surname"). They should be as diverse as possible (e.g. don't let all names start with "A") and name should not repeat.
+
 
 
 

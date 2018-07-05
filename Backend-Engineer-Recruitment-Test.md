@@ -2,7 +2,7 @@ Thank you for taking the time to work this test. While completing this test does
 
 The test consists of two parts:
 1. The assignment (coding test)
-2. A few technical questions
+2. Technical questions
 
 Deliverables:
 * CT-Assets-Backend-{name surname}.ZIP (code and database export)

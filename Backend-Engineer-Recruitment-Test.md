@@ -1,5 +1,3 @@
-# Backend Engineer Test
-
 Thank you for taking the time to work this test.
 
 The test consists of two parts:

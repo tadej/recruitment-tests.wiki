@@ -12,13 +12,14 @@ Deliverables:
 
 # Coding Test
 
-The repository contains three datasets:
-* [List of UNESCO World Heritage Sites](https://github.com/tadej/recruitment-tests/blob/master/datasets/unesco-world-heritage-sites.xml) (XML)
-* [A list of first names](https://github.com/tadej/recruitment-tests/blob/master/datasets/first-names.txt) (TXT)
-* [A list of last names](https://github.com/tadej/recruitment-tests/blob/master/datasets/last-names.txt) (TXT)
+You will be working with three public datasets:
+* [List of UNESCO World Heritage Sites](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/unesco-world-heritage-sites.xml) (XML)
+* [A list of first names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/first-names.txt) (TXT)
+* [A list of last names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/last-names.txt) (TXT)
 
 ## Database
 
+1. Import the list of UNESCO sites (<site/>, <latitude/> and <longitude/>)
 
 
 

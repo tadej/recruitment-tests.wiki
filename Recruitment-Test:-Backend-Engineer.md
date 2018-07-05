@@ -12,6 +12,14 @@ Deliverables:
 
 # Coding Test
 
+The repository contains three datasets:
+* List of UNESCO World Heritage Sites (XML)
+* A list of first names (TXT)
+* A list of last names (TXT)
+
+## Database
+
+
 
 
 _This page was inspired by https://github.com/justeat/JustEat.RecruitmentTest._

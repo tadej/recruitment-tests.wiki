@@ -54,8 +54,9 @@ If your code is something other than Node.js or PHP and MySQL or PostgreSQL, ple
 
 1. How much time did you spend working on your solution? 
 2. What could you do to improve it if you had more time?
-3. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
-4. Please describe yourself using JSON.
+3. How could you make your code run faster? What if there were a million records in the UNESCO database? Have you ever had to deal with such issues?
+4. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
+5. Please describe yourself using JSON.
 
 **Please send your deliverables to the person you were in touch with (recruiter, project manager, engineer, CTO).**
 

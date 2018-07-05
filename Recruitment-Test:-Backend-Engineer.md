@@ -10,7 +10,7 @@ Deliverables:
 * CT-Assets-Backend-{name surname}.ZIP (code and database export)
 * CT-Answers.txt
 
-## Coding Test
+## The Assignment (Coding Test)
 
 ### Test Datasets
 
@@ -51,11 +51,14 @@ Feel free to use whatever languages, web technologies and databases you feel com
 But please keep in mind that we are testing multiple candidates and cannot spend much time setting up environments. 
 If your code is something other than Node.js or PHP and MySQL or PostgreSQL, please provide a link where we can test your solution.
 
-## Questions
+## A Few Technical Questions
 
 1. How much time did you spend working on your solution? 
 2. What could you do to improve it if you had more time?
 3. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
 4. Please describe yourself using JSON.
+
+
+***
 
 _This page was directly inspired by https://github.com/justeat/JustEat.RecruitmentTest._

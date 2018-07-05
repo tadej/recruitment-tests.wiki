@@ -6,7 +6,7 @@ The test consists of two parts:
 
 Deliverables:
 * CT-Assets-Backend-{name surname}.ZIP (code and database export)
-* CT-Answers.txt
+* CT-Answers.txt (you can use markdown)
 
 ## The Assignment (Coding Test)
 

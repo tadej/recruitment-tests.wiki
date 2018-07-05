@@ -1,4 +1,4 @@
-Thank you for taking the time to work this test. 
+Thank you for taking the time to work this test. While completing this test does not guarantee that we will hire you, it will move us closer to understanding whether we are a good match.
 
 The test consists of two parts:
 * A coding test

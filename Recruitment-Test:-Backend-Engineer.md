@@ -10,20 +10,20 @@ Deliverables:
 * CT-Assets-Backend-{name surname}.ZIP (code and database export)
 * CT-Answers.txt
 
-# Coding Test
+## Coding Test
 
 You will be working with three public datasets:
 * [List of UNESCO World Heritage Sites](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/unesco-world-heritage-sites.xml) (XML)
 * [A list of first names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/first-names.txt) (TXT)
 * [A list of last names](https://raw.githubusercontent.com/tadej/recruitment-tests/master/datasets/last-names.txt) (TXT)
 
-## Database
+### Database
 
 1. Import the list of UNESCO sites (at minimum site name ("site"), latitude and longitude).
 2. Create a list of randomly generated personal names ("Name Surname" pairs). They should be as diverse as possible (e.g. don't let all names start with "A") and the names should not repeat. These will be our travel agents.
 3. Assign each of the UNESCO sites a unique travel agent.
 
-## Website
+### Website
 
 Create a website where the user can type in a location (e.g. _Betnavska cesta 120, Maribor, Slovenia_).
 
@@ -33,10 +33,17 @@ _Hint 1: you can use the Google Maps API to get the coordinates or the typed-in 
 
 _Hint 2: typing in just the coordinates (not the location) is also acceptable (but not preferred)_
 
-## Technology
+### Technology
 
-Feel free to use whatever web technologies and databases you feel comfortable with. 
+Feel free to use whatever languages, web technologies and databases you feel comfortable with. 
 But please keep in mind that we are testing multiple candidates and cannot spend much time setting up environments. 
 If your code is something other than Node.js or PHP and MySQL or PostgreSQL, please provide a link where we can test your solution.
 
-_This page was inspired by https://github.com/justeat/JustEat.RecruitmentTest._
+## Questions
+
+1. How much time did you spend working on your solution? 
+2. What could you do to improve it if you had more time?
+3. What is the most useful new feature of your chosen programming language? Did you get a chance to use it in this task? If not, what would be a good use case for it?
+4. Please describe yourself using JSON.
+
+_This page was directly inspired by https://github.com/justeat/JustEat.RecruitmentTest._

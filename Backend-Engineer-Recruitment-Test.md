@@ -33,7 +33,7 @@ https://github.com/smashew/NameDatabases
 
 3. Assign each of the UNESCO sites a unique travel agent.
 
-### Website
+### Assignment
 
 Create a website where the user can type in a location (e.g. _Betnavska cesta 120, Maribor, Slovenia_).
 

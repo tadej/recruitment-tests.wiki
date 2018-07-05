@@ -30,7 +30,9 @@ https://github.com/smashew/NameDatabases
 ### Database
 
 1. Import the list of UNESCO sites (at minimum site name ("site"), latitude and longitude).
-2. Create a list of randomly generated personal names ("Name Surname" pairs). They should be as diverse as possible (e.g. don't let all names start with "A") and the names should not repeat. These will be our travel agents.
+
+2. Create a list of **randomly generated** personal names ("Name Surname" pairs). They should be as diverse as possible (e.g. don't let all names start with "A") and the names should not repeat. These will be our travel agents.
+
 3. Assign each of the UNESCO sites a unique travel agent.
 
 ### Website

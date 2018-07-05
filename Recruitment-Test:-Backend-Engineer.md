@@ -31,5 +31,8 @@ _Hint 1: you can use the Google Maps API to get the coordinates or the typed in 
 
 _Hint 2: typing in just the coordinates (not the location) is also acceptable (but not preferred)_
 
+## Technology
+
+You can use whatever web technologies and databases you feel comfortable with. But please keep in mind that we cannot spend much time setting up environments, so if your code is something other than Node.js or PHP and the database MySQL or PostgreSQL, please provide a link where we can test your solution.
 
 _This page was inspired by https://github.com/justeat/JustEat.RecruitmentTest._
